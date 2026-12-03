@@ -1,0 +1,51 @@
+baseURL = "https://wyh030410.github.io/"
+languageCode = "en-us"
+title = "Yuhui Wang"
+theme = "kaslaanka"
+enableEmoji = true
+disableKinds = ["taxonomy", "term"]
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[[menu.primary]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.primary]]
+name = "About"
+url = "/about/"
+weight = 2
+
+[[menu.primary]]
+name = "GitHub"
+url = "https://github.com/wyh030410"
+weight = 3
+
+[[menu.primary]]
+name = "Email"
+url = "mailto:ywang513@stevens.edu"
+weight = 4
+
+[params]
+baseURL = "https://wyh030410.github.io/"
+sitename = "Yuhui Wang"
+description = "Yuhui Wang, M.S. student in Computer Science at Stevens Institute of Technology, interested in systems for AI agents."
+copyrights = "Yuhui Wang"
+projectsURL = "https://github.com/wyh030410?tab=repositories"
+brief_about = """
+<p class="tagline">M.S. Computer Science @ Stevens &middot; systems for AI agents</p>
+<p>I am a master's student in Computer Science at Stevens Institute of Technology, graduating in May 2027. I am interested in <strong>systems for AI agents</strong>: sandboxing, safe execution environments, and what it takes to let an agent run on a real machine without breaking it.</p>
+<p>Last summer I interned at Meituan, working on tool-calling reliability and evaluation for an AI customer-service agent. Now I am building a minimal terminal coding agent from scratch and running an LLM API gateway for my research lab.</p>
+"""
+
+[[params.myprojects]]
+name = "Minimal terminal coding agent"
+description = "a from-scratch agent loop with file and shell tools, built to study harness internals (in progress)"
+url = "/about/#currently"
+
+[[params.myprojects]]
+name = "LLM API gateway"
+description = "a self-hosted gateway that gives my research lab shared access to model APIs"
+url = "/about/#currently"
