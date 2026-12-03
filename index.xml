@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Yuhui Wang</title><link>https://wyh030410.github.io/</link><description>Recent content on Yuhui Wang</description><language>en-us</language><atom:link href="https://wyh030410.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>About me</title><link>https://wyh030410.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://wyh030410.github.io/about/</guid><description>&lt;p>I am an M.S. student in Computer Science at Stevens Institute of Technology, graduating in May 2027. Before that I studied Food Science and Engineering at Sichuan Agricultural University and moved into software through backend internships.&lt;/p>
+&lt;h2 id="research-interests">Research interests&lt;/h2>
+&lt;ul>
+&lt;li>&lt;strong>Systems for AI agents.&lt;/strong> Sandboxing, safe execution environments, harness reliability.&lt;/li>
+&lt;li>&lt;strong>AI for systems.&lt;/strong> Self-adapting, runtime-programmable systems that agents can safely modify.&lt;/li>
+&lt;li>&lt;strong>LLM serving infrastructure.&lt;/strong> Gateways, routing, and cost control for model APIs.&lt;/li>
+&lt;/ul>
+&lt;h2 id="currently">Currently&lt;/h2>
+&lt;ul>
+&lt;li>Building a &lt;strong>minimal terminal coding agent&lt;/strong> from scratch (model and tool loop, file and shell tools) to study harness internals. In progress; tool permissions, context compaction and subagents are next.&lt;/li>
+&lt;li>Running a &lt;strong>self-hosted LLM API gateway&lt;/strong> for my research lab.&lt;/li>
+&lt;li>Reading about agent-native filesystems (&lt;a href="https://arxiv.org/abs/2604.13536">YoloFS&lt;/a>) and how industrial agent harnesses implement sandboxing.&lt;/li>
+&lt;/ul>
+&lt;h2 id="previously">Previously&lt;/h2>
+&lt;p>&lt;strong>Meituan&lt;/strong>, AI Full-Stack Engineer Intern, Summer 2026&lt;/p></description></item></channel></rss>

@@ -1,0 +1,34 @@
+/* Site-specific tweaks on top of the Kaslaanka theme */
+
+body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+.nav li {
+	padding: 0 0.5rem;
+}
+
+.face .tagline {
+	text-align: center;
+	opacity: 0.75;
+	margin-bottom: 1.4rem;
+}
+
+.face p {
+	font-size: 1.0625rem;
+	line-height: 1.9rem;
+}
+
+.markdown.page-content {
+	font-size: 1.0625rem;
+	line-height: 1.9rem;
+}
+
+.markdown.page-content h2 {
+	margin-top: 2rem;
+}
+
+.meta-title {
+	margin-bottom: 0.6rem;
+	line-height: 1.7rem;
+}
