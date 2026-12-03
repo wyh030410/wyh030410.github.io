@@ -7,7 +7,8 @@ I am an M.S. student in Computer Science at Stevens Institute of Technology, gra
 
 ## Research interests
 
-- **Systems for AI agents.** Sandboxing, safe execution environments, harness reliability.
+- **Agent harnesses.** The runtime around the model: tool calling, permissions, context management, subagent orchestration, and how to make all of it reliable.
+- **Systems for AI agents.** Sandboxing and safe execution environments underneath the harness.
 - **AI for systems.** Self-adapting, runtime-programmable systems that agents can safely modify.
 - **LLM serving infrastructure.** Gateways, routing, and cost control for model APIs.
 
