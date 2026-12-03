@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Yuhui Wang</title><link>https://wyh030410.github.io/</link><description>Recent content on Yuhui Wang</description><language>en-us</language><atom:link href="https://wyh030410.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>About me</title><link>https://wyh030410.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://wyh030410.github.io/about/</guid><description>&lt;p>I am an M.S. student in Computer Science at Stevens Institute of Technology, graduating in May 2027. Before that I studied Food Science and Engineering at Sichuan Agricultural University and moved into software through backend internships.&lt;/p>
 &lt;h2 id="research-interests">Research interests&lt;/h2>
 &lt;ul>
-&lt;li>&lt;strong>Systems for AI agents.&lt;/strong> Sandboxing, safe execution environments, harness reliability.&lt;/li>
+&lt;li>&lt;strong>Agent harnesses.&lt;/strong> The runtime around the model: tool calling, permissions, context management, subagent orchestration, and how to make all of it reliable.&lt;/li>
+&lt;li>&lt;strong>Systems for AI agents.&lt;/strong> Sandboxing and safe execution environments underneath the harness.&lt;/li>
 &lt;li>&lt;strong>AI for systems.&lt;/strong> Self-adapting, runtime-programmable systems that agents can safely modify.&lt;/li>
 &lt;li>&lt;strong>LLM serving infrastructure.&lt;/strong> Gateways, routing, and cost control for model APIs.&lt;/li>
 &lt;/ul>
