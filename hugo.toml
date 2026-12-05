@@ -19,14 +19,19 @@ url = "/about/"
 weight = 2
 
 [[menu.primary]]
+name = "CV"
+url = "/cv.pdf"
+weight = 3
+
+[[menu.primary]]
 name = "GitHub"
 url = "https://github.com/wyh030410"
-weight = 3
+weight = 4
 
 [[menu.primary]]
 name = "Email"
 url = "mailto:ywang513@stevens.edu"
-weight = 4
+weight = 5
 
 [params]
 baseURL = "https://wyh030410.github.io/"
